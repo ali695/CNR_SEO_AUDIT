@@ -1,0 +1,40 @@
+# Dependencies and builds
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Environment and secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+!.env.vercel.example
+
+# Logs and coverage
+*.log
+coverage/
+.eslintcache
+
+# Test artifacts
+test-results/
+playwright-report/
+
+# Local data
+storage/crawls/*
+!storage/crawls/.gitkeep
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Vercel
+.vercel/
+
+# Temporary files
+*.tmp
+*.temp
